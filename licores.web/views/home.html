@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="La Reserva — Licorería Premium. Destilados de excepción, colecciones exclusivas y servicio personalizado." />
+  <title>La Reserva — Licorería Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="/home.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <a href="#inicio" class="nav-logo" aria-label="La Reserva — Inicio">
+      <span class="brand-name">La Reserva</span>
+      <span class="brand-tagline">Licorería Premium</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#colecciones">Colecciones</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      
+    </ul>
+    <a href="index.ejs" class="nav-cta">Ir a la Tienda</a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Menú mobile -->
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <a href="#colecciones">Colecciones</a>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+    <a href="/index.ejs" style="color:var(--gold)">Ir a la Tienda →</a>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+       HERO — fondo: champan_espumoso.webp
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="inicio" aria-label="Sección principal">
+
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow">Destilados de Excepción</span>
+
+      <h1 class="hero-title">
+        El Arte de<br>
+        <em>Saborear</em><br>
+        lo Único
+      </h1>
+
+      <p class="hero-subtitle">
+        Curadurías exclusivas de whisky, cognac, ron añejo y vinos de alta gama.
+        Cada botella cuenta una historia; cada sorbo, una experiencia irrepetible.
+      </p>
+
+      <div class="hero-actions">
+        <a href="/index.ejs" class="btn-primary">Explorar inventario</a>
+        <a href="#colecciones" class="btn-secondary">Ver Colecciones</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       STATS
+  ═══════════════════════════════════════════ -->
+  <section class="stats-section reveal" aria-label="Cifras destacadas">
+    <div class="stat-item">
+      <div class="stat-number" data-count="1200" data-suffix="+">0+</div>
+      <div class="stat-label">Referencias en Stock</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-count="18" data-suffix=" años">0 años</div>
+      <div class="stat-label">De Tradición y Experiencia</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-count="40" data-suffix="+">0+</div>
+      <div class="stat-label">Países Representados</div>
+    </div>
+  </section>
+
+
+  <div class="divider reveal" aria-hidden="true">
+    <div class="divider-line"></div>
+    <div class="divider-diamond"></div>
+    <div class="divider-line"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+       COLECCIONES — cards con imágenes reales
+  ═══════════════════════════════════════════ -->
+  <section class="collections-section" id="colecciones" aria-labelledby="col-title">
+
+    <div class="section-header reveal">
+      <div>
+        <div class="section-eyebrow">Selección Curada</div>
+        <h2 class="section-title" id="col-title">Nuestras<br><em>Colecciones</em></h2>
+      </div>
+      <a href="/index.ejs" class="section-link">Ver Catálogo Completo &nbsp;→</a>
+    </div>
+
+    <div class="cards-grid">
+
+      <!-- Card 1 — Whiskies: whiskies_johnnie_walker_azul -->
+      <article class="card reveal" data-delay="0">
+        <img
+          class="card-img"
+          src="/assets/whiskies_johnnie_walker_azul.webp"
+          alt="Whiskies del Mundo"
+          loading="lazy"
+        />
+        <div class="card-overlay" aria-hidden="true"></div>
+        <div class="card-content">
+          <div class="card-category">Single Malt & Blends</div>
+          <h3 class="card-title">Whiskies<br>del Mundo</h3>
+          <a href="/index.ejs" class="card-cta">Descubrir &nbsp;→</a>
+        </div>
+      </article>
+
+      <!-- Card 2 — Champán: champan_espumoso -->
+      <article class="card reveal" data-delay="120">
+        <img
+          class="card-img"
+          src="/assets/champan_espumoso.webp"
+          alt="Champán & Espumantes"
+          loading="lazy"
+        />
+        <div class="card-overlay" aria-hidden="true"></div>
+        <div class="card-content">
+          <div class="card-category">Grand Cru & Reserva</div>
+          <h3 class="card-title">Champán &<br>Espumantes</h3>
+          <a href="/index.ejs" class="card-cta">Descubrir &nbsp;→</a>
+        </div>
+      </article>
+
+      <!-- Card 3 — Rones: Rones -->
+      <article class="card reveal" data-delay="240">
+        <img
+          class="card-img"
+          src="/assets/Rones.webp"
+          alt="Rones Añejos"
+          loading="lazy"
+        />
+        <div class="card-overlay" aria-hidden="true"></div>
+        <div class="card-content">
+          <div class="card-category">Añejos & XO</div>
+          <h3 class="card-title">Rones &<br>Cognacs</h3>
+          <a href="/index.ejs" class="card-cta">Descubrir &nbsp;→</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       FEATURED BANNER — fondo: Rones.webp
+  ═══════════════════════════════════════════ -->
+  <div class="featured-banner reveal" role="complementary" aria-label="Edición limitada">
+    <div class="featured-banner-bg" aria-hidden="true"></div>
+    <div class="featured-bg-text" aria-hidden="true">Reserva</div>
+    <div class="featured-content">
+      <span class="featured-badge">Edición Limitada</span>
+      <h2 class="featured-title">
+        Colección Aniversario<br>
+        <em>Reserve 25 Años</em>
+      </h2>
+      <p class="featured-desc">
+        Seleccionados a mano por nuestros maestros catadores, estos destilados
+        representan la cúspide del arte artesanal. Disponibilidad extremadamente limitada.
+      </p>
+      <a href="/index.ejs" class="btn-primary">Reservar Ahora</a>
+    </div>
+  </div>
+
+
+  <div class="divider reveal" aria-hidden="true" style="margin-top:5rem">
+    <div class="divider-line"></div>
+    <div class="divider-diamond"></div>
+    <div class="divider-line"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+       PRODUCTOS DESTACADOS — imágenes reales
+  ═══════════════════════════════════════════ -->
+  <section class="products-section" id="productos" aria-labelledby="prod-title">
+
+    <div class="section-header reveal">
+      <div>
+        <div class="section-eyebrow">Lo Más Selecto</div>
+        <h2 class="section-title" id="prod-title">Productos<br><em>Destacados</em></h2>
+      </div>
+      <a href="/index.ejs" class="section-link">Ver todos &nbsp;→</a>
+    </div>
+
+    <div class="products-grid">
+
+      <div class="product-card reveal" data-delay="0">
+        <div class="product-img-wrap">
+          <img src="/assets/whiskies_johnnie_walker_azul.webp" alt="Johnnie Walker Blue Label" loading="lazy" />
+        </div>
+        <div class="product-tag">Whisky Blend</div>
+        <div class="product-name">Johnnie Walker<br>Blue Label</div>
+        <div class="product-origin">Escocia · 750 ml</div>
+        <div class="product-price">S/ 890</div>
+      </div>
+
+      <div class="product-card reveal" data-delay="100">
+        <div class="product-img-wrap">
+          <img src="/assets/champan_espumoso.webp" alt="Champán Premium" loading="lazy" />
+        </div>
+        <div class="product-tag">Champán</div>
+        <div class="product-name">Cuvée Prestige<br>Brut</div>
+        <div class="product-origin">Francia · 750 ml</div>
+        <div class="product-price">S/ 420</div>
+      </div>
+
+      <div class="product-card reveal" data-delay="200">
+        <div class="product-img-wrap">
+          <img src="/assets/Rones.webp" alt="Ron Añejo" loading="lazy" />
+        </div>
+        <div class="product-tag">Ron Añejo</div>
+        <div class="product-name">Gran Reserva<br>21 Años</div>
+        <div class="product-origin">Cuba · 700 ml</div>
+        <div class="product-price">S/ 340</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       POR QUÉ NOSOTROS — imágenes reales
+  ═══════════════════════════════════════════ -->
+  <section class="why-section" id="nosotros" aria-labelledby="why-title">
+
+    <div class="why-visual reveal" aria-hidden="true">
+      <!-- Imagen principal: whisky -->
+      <img
+        class="why-img-main"
+        src="/assets/whiskies_johnnie_walker_azul.webp"
+        alt="Whiskies de alta gama"
+        loading="lazy"
+      />
+      <!-- Imagen acento: champán -->
+      <img
+        class="why-img-accent"
+        src="/assets/champan_espumoso.webp"
+        alt="Champán espumoso"
+        loading="lazy"
+      />
+    </div>
+
+    <div class="reveal" data-delay="150">
+      <div class="section-eyebrow">Nuestra Filosofía</div>
+      <h2 class="section-title" id="why-title">Por Qué<br><em>La Reserva</em></h2>
+
+      <div class="why-features">
+        <div class="why-feature">
+          <div class="why-feature-icon" aria-hidden="true">◈</div>
+          <div class="why-feature-text">
+            <h4>Curaduría Experta</h4>
+            <p>Cada botella es seleccionada personalmente por nuestros sommeliers certificados, garantizando autenticidad y calidad excepcional.</p>
+          </div>
+        </div>
+        <div class="why-feature">
+          <div class="why-feature-icon" aria-hidden="true">◉</div>
+          <div class="why-feature-text">
+            <h4>Importación Directa</h4>
+            <p>Trabajamos directamente con destilerías y bodegas de origen, asegurando trazabilidad completa y precios justos.</p>
+          </div>
+        </div>
+        <div class="why-feature">
+          <div class="why-feature-icon" aria-hidden="true">◇</div>
+          <div class="why-feature-text">
+            <h4>Asesoría Personalizada</h4>
+            <p>Nuestro equipo te guía en la elección perfecta para cada ocasión, maridaje o regalo de lujo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       TESTIMONIO
+  ═══════════════════════════════════════════ -->
+  <section class="testimonial-section reveal" aria-label="Testimonio">
+    <blockquote>
+      <p class="testimonial-quote">
+        La Reserva no es una licorería, es una institución. Cada visita es un viaje sensorial que termina siempre con la botella perfecta en las manos.
+      </p>
+      <footer class="testimonial-author">
+        Roberto Valdés
+        <span>Chef & Sommelier, Lima</span>
+      </footer>
+    </blockquote>
+  </section>
+
+
+ 
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">La Reserva</span>
+        <span class="brand-tagline">Licorería Premium · Lima, Perú</span>
+        <p>Destilados de excepción para quienes aprecian la diferencia entre lo bueno y lo extraordinario. Importación directa desde 2006.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Categorías</h5>
+        <ul>
+          <li><a href="#">Whiskies</a></li>
+          <li><a href="#">Champán & Espumantes</a></li>
+          <li><a href="#">Rones & Cognacs</a></li>
+          <li><a href="#">Gin & Vodka</a></li>
+          <li><a href="#">Ediciones Limitadas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#">Catas Privadas</a></li>
+          <li><a href="#">Regalos Corporativos</a></li>
+          <li><a href="#">Asesoría de Colección</a></li>
+          <li><a href="#">Maridaje</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="#">+51 999 999 999</a></li>
+          <li><a href="#">hola@lareserva.pe</a></li>
+          <li><a href="#">Av. Principal 123, Miraflores</a></li>
+          <li><a href="#">Lun – Sáb: 10am – 9pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="footer-year"></span> La Reserva Licorería Premium. Todos los derechos reservados. · Prohibida la venta a menores de 18 años.</p>
+      <nav class="footer-socials" aria-label="Redes sociales">
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="Facebook">fb</a>
+        <a href="#" aria-label="WhatsApp">wa</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <script src="/home.js"></script>
+  <script>
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
